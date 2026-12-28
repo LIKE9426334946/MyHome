@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/property.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/world/lighting.gd" id="2"]
+
+[node name="Property" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Building" type="Node3D" parent="."]
+[node name="Furniture" type="Node3D" parent="."]
+[node name="Garden" type="Node3D" parent="."]
+[node name="Doors" type="Node3D" parent="."]
+[node name="Switches" type="Node3D" parent="."]
+[node name="Lighting" type="Node3D" parent="."]
+script = ExtResource("2")

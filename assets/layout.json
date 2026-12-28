@@ -1,0 +1,2689 @@
+{
+  "building": [
+    {
+      "model": "foundation",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "gallery_slab",
+      "at": [
+        0,
+        3.2,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "flat_roof",
+      "at": [
+        0,
+        6.4,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "front",
+      "at": [
+        -7,
+        0,
+        5.3
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "rear",
+      "at": [
+        -7,
+        0,
+        -5.3
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "west",
+      "at": [
+        -6.9,
+        0,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "east",
+      "at": [
+        6.9,
+        0,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wash_side",
+      "at": [
+        3.92,
+        0,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wash_front",
+      "at": [
+        3.85,
+        0,
+        1.6
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "master_wall",
+      "at": [
+        -1.12,
+        3.2,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "suite_rear",
+      "at": [
+        -1.05,
+        3.2,
+        2.04
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "suite_side",
+      "at": [
+        1.82,
+        3.2,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "library_back",
+      "at": [
+        -6.8,
+        3.2,
+        -1.16
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "study_wall",
+      "at": [
+        -1.12,
+        3.2,
+        -1.23
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "cinema_side",
+      "at": [
+        3.92,
+        3.2,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "cinema_front",
+      "at": [
+        3.85,
+        3.2,
+        -1.66
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "upper_front",
+      "at": [
+        -7,
+        3.2,
+        5.3
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "upper_rear",
+      "at": [
+        -7,
+        3.2,
+        -5.3
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "upper_west",
+      "at": [
+        -6.9,
+        3.2,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "upper_east",
+      "at": [
+        6.9,
+        3.2,
+        5.2
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "oak_stairs",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "zone": "stairs"
+    },
+    {
+      "model": "balcony",
+      "at": [
+        0,
+        3.2,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wash_floor",
+      "at": [
+        5.393,
+        0,
+        3.433
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "suite_floor",
+      "at": [
+        0.348,
+        3.2,
+        3.655
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "canopy",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "furniture": [
+    {
+      "model": "walnut_library",
+      "at": [
+        -4.053,
+        3.2,
+        -1.459
+      ],
+      "yaw": 180,
+      "zone": "study"
+    },
+    {
+      "model": "studio_desk",
+      "at": [
+        -4.54,
+        3.2,
+        -4.575
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "mechanical_keys",
+      "at": [
+        -4.667,
+        3.972,
+        -4.411
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "tower",
+      "at": [
+        -3.502,
+        3.972,
+        -4.628
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "code_monitor",
+      "at": [
+        -4.251,
+        3.972,
+        -4.768
+      ],
+      "yaw": -12
+    },
+    {
+      "model": "landscape_monitor",
+      "at": [
+        -5.013,
+        3.972,
+        -4.768
+      ],
+      "yaw": 12
+    },
+    {
+      "model": "articulated_light",
+      "at": [
+        -5.487,
+        3.972,
+        -4.642
+      ],
+      "yaw": -25,
+      "zone": "study",
+      "control": [
+        0.158,
+        0.424,
+        0
+      ]
+    },
+    {
+      "model": "notebooks",
+      "at": [
+        -5.442,
+        3.972,
+        -4.355
+      ],
+      "yaw": 8
+    },
+    {
+      "model": "tea_cup",
+      "at": [
+        -4.009,
+        3.972,
+        -4.373
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "task_chair",
+      "at": [
+        -4.699,
+        3.215,
+        -3.481
+      ],
+      "yaw": 161
+    },
+    {
+      "model": "whiteboard",
+      "at": [
+        -1.194,
+        4.82,
+        -4.128
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "fern",
+      "at": [
+        -1.906,
+        3.2,
+        -4.618
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "dracaena",
+      "at": [
+        -6.205,
+        3.2,
+        -1.924
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "small_rug",
+      "at": [
+        -4.474,
+        3.2,
+        -3.391
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "linen_drape_0",
+      "at": [
+        -4.08,
+        0,
+        5.013
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "linen_drape_1",
+      "at": [
+        -6.586,
+        0,
+        -2.661
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "linen_drape_2",
+      "at": [
+        -4.576,
+        0,
+        -5.009
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "linen_drape_3",
+      "at": [
+        -4.213,
+        3.2,
+        5.012
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "linen_drape_4",
+      "at": [
+        -6.592,
+        3.2,
+        -3.243
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "linen_drape_5",
+      "at": [
+        4.832,
+        3.2,
+        -5.03
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "dining_table",
+      "at": [
+        -3.918,
+        0,
+        -2.912
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -4.515,
+        0,
+        -2.108
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -3.321,
+        0,
+        -2.108
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -4.515,
+        0,
+        -3.716
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -3.321,
+        0,
+        -3.716
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -5.406,
+        0,
+        -2.912
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "dining_chair",
+      "at": [
+        -2.43,
+        0,
+        -2.912
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "globe",
+      "at": [
+        -4.511,
+        0,
+        -2.912
+      ],
+      "yaw": 0,
+      "zone": "dining",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "globe",
+      "at": [
+        -3.325,
+        0,
+        -2.912
+      ],
+      "yaw": 0,
+      "zone": "dining",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "dracaena",
+      "at": [
+        -5.913,
+        0,
+        -4.289
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "coffee_bar",
+      "at": [
+        -1.649,
+        0,
+        -4.956
+      ],
+      "yaw": 0,
+      "zone": "dining"
+    },
+    {
+      "model": "fridge",
+      "at": [
+        0.175,
+        0,
+        -4.753
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "cook_wall",
+      "at": [
+        3.388,
+        0,
+        -4.819
+      ],
+      "yaw": 0,
+      "zone": "kitchen"
+    },
+    {
+      "model": "pantry",
+      "at": [
+        6.412,
+        0,
+        -3.214
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "microwave",
+      "at": [
+        6.434,
+        0.926,
+        -3.214
+      ],
+      "yaw": -90,
+      "zone": "kitchen"
+    },
+    {
+      "model": "olive",
+      "at": [
+        6.186,
+        0,
+        -1.556
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "island",
+      "at": [
+        2.392,
+        0,
+        -2.865
+      ],
+      "yaw": 0,
+      "zone": "kitchen"
+    },
+    {
+      "model": "stool",
+      "at": [
+        0.279,
+        0,
+        -2.495
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "stool",
+      "at": [
+        0.279,
+        0,
+        -3.143
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "globe",
+      "at": [
+        1.224,
+        0,
+        -2.835
+      ],
+      "yaw": 0,
+      "zone": "kitchen",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "globe",
+      "at": [
+        2.433,
+        0,
+        -2.835
+      ],
+      "yaw": 0,
+      "zone": "kitchen",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "globe",
+      "at": [
+        3.642,
+        0,
+        -2.835
+      ],
+      "yaw": 0,
+      "zone": "kitchen",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "linen_sectional",
+      "at": [
+        -2.608,
+        0,
+        2.024
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "wool_carpet",
+      "at": [
+        -4.15,
+        0,
+        2.058
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "travertine_table",
+      "at": [
+        -4.312,
+        0.017,
+        1.73
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "media_wall",
+      "at": [
+        -6.799,
+        0,
+        1.931
+      ],
+      "yaw": 90,
+      "zone": "living"
+    },
+    {
+      "model": "lounge_tv",
+      "at": [
+        -6.534,
+        1.484,
+        1.805
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "rubber_tree",
+      "at": [
+        -5.578,
+        0,
+        4.329
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "lamp",
+      "at": [
+        -2.427,
+        0,
+        -0.124
+      ],
+      "yaw": 0,
+      "zone": "living",
+      "control": [
+        0,
+        1.567,
+        0
+      ]
+    },
+    {
+      "model": "olive",
+      "at": [
+        -5.922,
+        0,
+        -0.689
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "floor_mirror",
+      "at": [
+        -1.139,
+        0,
+        5.195
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "shoe_bench",
+      "at": [
+        1.593,
+        0,
+        4.941
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "entry_mat",
+      "at": [
+        0.183,
+        0,
+        4.321
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "shoe_cabinet",
+      "at": [
+        1.779,
+        0,
+        0.068
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "poster_2",
+      "at": [
+        2.019,
+        1.817,
+        -0.658
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "poster_0",
+      "at": [
+        3.781,
+        1.617,
+        -0.403
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -5.479,
+        3,
+        3.501
+      ],
+      "yaw": 0,
+      "zone": "living"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -5.479,
+        3,
+        0.453
+      ],
+      "yaw": 0,
+      "zone": "living"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -2.279,
+        3,
+        3.501
+      ],
+      "yaw": 0,
+      "zone": "living"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -2.279,
+        3,
+        0.453
+      ],
+      "yaw": 0,
+      "zone": "living"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.187,
+        3,
+        3.331
+      ],
+      "yaw": 0,
+      "zone": "entry"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.187,
+        3,
+        0.348
+      ],
+      "yaw": 0,
+      "zone": "entry"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.187,
+        3,
+        0.172
+      ],
+      "yaw": 0,
+      "zone": "entry"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        1.4,
+        3,
+        -3.951
+      ],
+      "yaw": 0,
+      "zone": "kitchen"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        4.83,
+        3,
+        -3.951
+      ],
+      "yaw": 0,
+      "zone": "kitchen"
+    },
+    {
+      "model": "rain_shower",
+      "at": [
+        4.685,
+        0.01,
+        4.488
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "wc",
+      "at": [
+        6.091,
+        0.01,
+        4.858
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "vanity",
+      "at": [
+        6.488,
+        0.01,
+        3.059
+      ],
+      "yaw": -90,
+      "zone": "washroom"
+    },
+    {
+      "model": "towel",
+      "at": [
+        3.999,
+        1.312,
+        2.795
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.432,
+        3,
+        2.798
+      ],
+      "yaw": 0,
+      "zone": "washroom"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.432,
+        3,
+        4.311
+      ],
+      "yaw": 0,
+      "zone": "washroom"
+    },
+    {
+      "model": "platform_bed",
+      "at": [
+        -5.534,
+        3.2,
+        2.154
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wardrobe",
+      "at": [
+        -4.524,
+        3.2,
+        -0.721
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "woven_rug",
+      "at": [
+        -4.144,
+        3.2,
+        2.164
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "night_table",
+      "at": [
+        -6.444,
+        3.2,
+        3.793
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "bedside_lamp",
+      "at": [
+        -6.47,
+        3.74,
+        3.793
+      ],
+      "yaw": 90,
+      "zone": "bedroom",
+      "control": [
+        0,
+        0.321,
+        0
+      ]
+    },
+    {
+      "model": "night_table",
+      "at": [
+        -6.444,
+        3.2,
+        0.512
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "bedside_lamp",
+      "at": [
+        -6.47,
+        3.74,
+        0.512
+      ],
+      "yaw": 90,
+      "zone": "bedroom",
+      "control": [
+        0,
+        0.321,
+        0
+      ]
+    },
+    {
+      "model": "poster_1",
+      "at": [
+        -6.795,
+        5.316,
+        2.716
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "poster_0",
+      "at": [
+        -6.795,
+        5.316,
+        1.586
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "dracaena",
+      "at": [
+        -1.859,
+        3.2,
+        4.418
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -5.712,
+        6.2,
+        0.079
+      ],
+      "yaw": 0,
+      "zone": "bedroom"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -2.646,
+        6.2,
+        0.079
+      ],
+      "yaw": 0,
+      "zone": "bedroom"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -5.712,
+        6.2,
+        3.951
+      ],
+      "yaw": 0,
+      "zone": "bedroom"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        -2.646,
+        6.2,
+        3.951
+      ],
+      "yaw": 0,
+      "zone": "bedroom"
+    },
+    {
+      "model": "rain_shower",
+      "at": [
+        -0.355,
+        3.21,
+        4.488
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "wc",
+      "at": [
+        1.051,
+        3.21,
+        4.858
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "vanity",
+      "at": [
+        1.448,
+        3.21,
+        3.059
+      ],
+      "yaw": -90,
+      "zone": "ensuite"
+    },
+    {
+      "model": "towel",
+      "at": [
+        -0.31,
+        4.615,
+        2.119
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.392,
+        6.2,
+        2.798
+      ],
+      "yaw": 0,
+      "zone": "ensuite"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.392,
+        6.2,
+        4.311
+      ],
+      "yaw": 0,
+      "zone": "ensuite"
+    },
+    {
+      "model": "cinema_wall",
+      "at": [
+        3.997,
+        3.2,
+        1.356
+      ],
+      "yaw": 90,
+      "zone": "cinema"
+    },
+    {
+      "model": "cinema_screen",
+      "at": [
+        4.191,
+        4.726,
+        1.356
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "controller",
+      "at": [
+        4.335,
+        3.715,
+        1.64
+      ],
+      "yaw": 72
+    },
+    {
+      "model": "controller",
+      "at": [
+        4.335,
+        3.715,
+        1.072
+      ],
+      "yaw": 108
+    },
+    {
+      "model": "game_station",
+      "at": [
+        5.391,
+        3.2,
+        4.715
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "game_controls",
+      "at": [
+        5.518,
+        3.972,
+        4.551
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "rgb_tower",
+      "at": [
+        4.653,
+        3.972,
+        4.768
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "ultrawide",
+      "at": [
+        5.52,
+        3.972,
+        4.868
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "gaming_chair",
+      "at": [
+        5.442,
+        3.2,
+        3.531
+      ],
+      "yaw": -23
+    },
+    {
+      "model": "beanbag",
+      "at": [
+        6.142,
+        3.2,
+        1.117
+      ],
+      "yaw": 108
+    },
+    {
+      "model": "indigo_rug",
+      "at": [
+        5.536,
+        3.2,
+        1.421
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "poster_1",
+      "at": [
+        6.796,
+        4.763,
+        -0.409
+      ],
+      "yaw": -90
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.324,
+        6.2,
+        3.9
+      ],
+      "yaw": 0,
+      "zone": "cinema"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.324,
+        6.2,
+        0.374
+      ],
+      "yaw": 0,
+      "zone": "cinema"
+    },
+    {
+      "model": "wicker",
+      "at": [
+        5.818,
+        3.2,
+        -3.962
+      ],
+      "yaw": -38
+    },
+    {
+      "model": "side_table",
+      "at": [
+        4.624,
+        3.2,
+        -4.156
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "lamp",
+      "at": [
+        6.187,
+        3.2,
+        -2.966
+      ],
+      "yaw": 0,
+      "zone": "hall",
+      "control": [
+        0,
+        1.567,
+        0
+      ]
+    },
+    {
+      "model": "olive",
+      "at": [
+        -0.462,
+        3.2,
+        -4.461
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "poster_2",
+      "at": [
+        -0.499,
+        4.836,
+        1.965
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "poster_1",
+      "at": [
+        0.709,
+        4.836,
+        1.965
+      ],
+      "yaw": 180
+    },
+    {
+      "model": "olive",
+      "at": [
+        1.297,
+        3.2,
+        1.354
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.413,
+        6.2,
+        -3.443
+      ],
+      "yaw": 0,
+      "zone": "hall"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        3.525,
+        6.2,
+        -3.357
+      ],
+      "yaw": 0,
+      "zone": "hall"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        0.493,
+        6.2,
+        0.19
+      ],
+      "yaw": 0,
+      "zone": "hall"
+    },
+    {
+      "model": "downlight",
+      "at": [
+        5.893,
+        6.2,
+        -3.616
+      ],
+      "yaw": 0,
+      "zone": "hall"
+    },
+    {
+      "model": "globe",
+      "at": [
+        2.864,
+        3.2,
+        2.561
+      ],
+      "yaw": 0,
+      "zone": "stairs",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "globe",
+      "at": [
+        2.864,
+        3.2,
+        1.046
+      ],
+      "yaw": 0,
+      "zone": "stairs",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "globe",
+      "at": [
+        2.864,
+        3.2,
+        -0.469
+      ],
+      "yaw": 0,
+      "zone": "stairs",
+      "control": [
+        0,
+        2.137,
+        0
+      ]
+    },
+    {
+      "model": "rubber_tree",
+      "at": [
+        -0.464,
+        3.2,
+        -6.061
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "olive",
+      "at": [
+        0.452,
+        3.2,
+        -6.912
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "dracaena",
+      "at": [
+        6.375,
+        3.2,
+        -6.036
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "side_table",
+      "at": [
+        4.326,
+        3.2,
+        -6.502
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wicker",
+      "at": [
+        3.287,
+        3.2,
+        -6.464
+      ],
+      "yaw": 109
+    },
+    {
+      "model": "wicker",
+      "at": [
+        5.438,
+        3.2,
+        -6.438
+      ],
+      "yaw": -108
+    }
+  ],
+  "garden": [
+    {
+      "model": "grounds",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        -4.389,
+        -0.119,
+        6.419
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        4.258,
+        -0.119,
+        6.522
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        -8.169,
+        -0.119,
+        -2.33
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        -4.213,
+        -0.119,
+        -6.553
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        2.46,
+        -0.119,
+        -8.202
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        8.331,
+        -0.119,
+        1.53
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        8.439,
+        -0.119,
+        -3.782
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "wildflowers",
+      "at": [
+        -8.307,
+        -0.119,
+        3.668
+      ],
+      "yaw": 90
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -10.374,
+        -0.106,
+        6.261
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -11.596,
+        -0.106,
+        -1.299
+      ],
+      "yaw": 78
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -10.597,
+        -0.106,
+        -6.719
+      ],
+      "yaw": 156
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -5.487,
+        -0.106,
+        -9.886
+      ],
+      "yaw": 234
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -0.594,
+        -0.106,
+        -11.34
+      ],
+      "yaw": 312
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        6.428,
+        -0.106,
+        -10.845
+      ],
+      "yaw": 390
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        10.893,
+        -0.106,
+        -4.733
+      ],
+      "yaw": 468
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        11.331,
+        -0.106,
+        3.239
+      ],
+      "yaw": 546
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        8.107,
+        -0.106,
+        9.873
+      ],
+      "yaw": 624
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        3.728,
+        -0.106,
+        10.315
+      ],
+      "yaw": 702
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -5.118,
+        -0.106,
+        10.442
+      ],
+      "yaw": 780
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -10.656,
+        -0.106,
+        11.214
+      ],
+      "yaw": 858
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        18.30141,
+        -0.116,
+        -0.0
+      ],
+      "yaw": 0
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        19.61567,
+        -0.116,
+        -4.83483
+      ],
+      "yaw": 13
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        18.12326,
+        -0.116,
+        -9.51182
+      ],
+      "yaw": 26
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        19.6644,
+        -0.116,
+        -17.42114
+      ],
+      "yaw": 39
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        14.66441,
+        -0.116,
+        -21.24506
+      ],
+      "yaw": 52
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        9.23153,
+        -0.116,
+        -24.34154
+      ],
+      "yaw": 65
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        2.27463,
+        -0.116,
+        -18.73329
+      ],
+      "yaw": 78
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -2.8244,
+        -0.116,
+        -23.26101
+      ],
+      "yaw": 91
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -8.7607,
+        -0.116,
+        -23.10008
+      ],
+      "yaw": 104
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -14.17361,
+        -0.116,
+        -20.53402
+      ],
+      "yaw": 117
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -13.82451,
+        -0.116,
+        -12.24744
+      ],
+      "yaw": 130
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -23.21568,
+        -0.116,
+        -12.18453
+      ],
+      "yaw": 143
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -17.89941,
+        -0.116,
+        -4.41181
+      ],
+      "yaw": 156
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -20.28015,
+        -0.116,
+        0.0
+      ],
+      "yaw": 169
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -25.91048,
+        -0.116,
+        6.38636
+      ],
+      "yaw": 182
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -21.77723,
+        -0.116,
+        11.42957
+      ],
+      "yaw": 195
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -16.17201,
+        -0.116,
+        14.32715
+      ],
+      "yaw": 208
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        -15.01133,
+        -0.116,
+        21.74767
+      ],
+      "yaw": 221
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        -8.89388,
+        -0.116,
+        23.45123
+      ],
+      "yaw": 234
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        -2.74432,
+        -0.116,
+        22.60149
+      ],
+      "yaw": 247
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        3.06316,
+        -0.116,
+        25.22736
+      ],
+      "yaw": 260
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        7.75125,
+        -0.116,
+        20.43838
+      ],
+      "yaw": 273
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        12.50305,
+        -0.116,
+        18.1138
+      ],
+      "yaw": 286
+    },
+    {
+      "model": "tree_2",
+      "at": [
+        15.21376,
+        -0.116,
+        13.47822
+      ],
+      "yaw": 299
+    },
+    {
+      "model": "tree_0",
+      "at": [
+        22.8662,
+        -0.116,
+        12.00111
+      ],
+      "yaw": 312
+    },
+    {
+      "model": "tree_1",
+      "at": [
+        17.88826,
+        -0.116,
+        4.40906
+      ],
+      "yaw": 325
+    }
+  ],
+  "doors": [
+    {
+      "model": "door_entry",
+      "at": [
+        -0.4635,
+        0,
+        5.3
+      ],
+      "yaw": 0,
+      "swing": -1,
+      "width": 1.2770000000000001,
+      "id": "entry"
+    },
+    {
+      "model": "door_washroom",
+      "at": [
+        4.8385,
+        0,
+        1.6
+      ],
+      "yaw": 0,
+      "swing": -1,
+      "width": 1.073,
+      "id": "washroom"
+    },
+    {
+      "model": "door_ensuite",
+      "at": [
+        -1.12,
+        3.2,
+        3.5745
+      ],
+      "yaw": 90,
+      "swing": 1,
+      "width": 1.073,
+      "id": "ensuite"
+    },
+    {
+      "model": "door_bedroom",
+      "at": [
+        -1.12,
+        3.2,
+        1.0325
+      ],
+      "yaw": 90,
+      "swing": 1,
+      "width": 1.073,
+      "id": "bedroom"
+    },
+    {
+      "model": "door_study",
+      "at": [
+        -1.12,
+        3.2,
+        -2.0545
+      ],
+      "yaw": 90,
+      "swing": -1,
+      "width": 1.073,
+      "id": "study"
+    },
+    {
+      "model": "door_cinema",
+      "at": [
+        4.7825,
+        3.2,
+        -1.66
+      ],
+      "yaw": 0,
+      "swing": -1,
+      "width": 1.073,
+      "id": "cinema"
+    },
+    {
+      "model": "door_terrace",
+      "at": [
+        1.6205,
+        3.2,
+        -5.3
+      ],
+      "yaw": 0,
+      "swing": 1,
+      "width": 1.2570000000000001,
+      "id": "terrace"
+    }
+  ],
+  "switches": [
+    {
+      "model": "switch",
+      "at": [
+        -1.195,
+        4.48,
+        -1.771
+      ],
+      "yaw": -90,
+      "zone": "study"
+    },
+    {
+      "model": "switch",
+      "at": [
+        6.282,
+        1.292,
+        1.526
+      ],
+      "yaw": 180,
+      "zone": "kitchen"
+    },
+    {
+      "model": "switch",
+      "at": [
+        -0.664,
+        1.285,
+        -5.196
+      ],
+      "yaw": 0,
+      "zone": "dining"
+    },
+    {
+      "model": "switch",
+      "at": [
+        0.993,
+        1.244,
+        5.198
+      ],
+      "yaw": 180,
+      "zone": "entry"
+    },
+    {
+      "model": "switch",
+      "at": [
+        -6.793,
+        1.285,
+        4.498
+      ],
+      "yaw": 90,
+      "zone": "living"
+    },
+    {
+      "model": "switch",
+      "at": [
+        6.338,
+        1.228,
+        1.681
+      ],
+      "yaw": 0,
+      "zone": "washroom"
+    },
+    {
+      "model": "switch",
+      "at": [
+        -1.194,
+        4.478,
+        -0.357
+      ],
+      "yaw": -90,
+      "zone": "bedroom"
+    },
+    {
+      "model": "switch",
+      "at": [
+        0.248,
+        4.429,
+        2.12
+      ],
+      "yaw": 0,
+      "zone": "ensuite"
+    },
+    {
+      "model": "switch",
+      "at": [
+        6.123,
+        4.481,
+        -1.584
+      ],
+      "yaw": 0,
+      "zone": "cinema"
+    },
+    {
+      "model": "switch",
+      "at": [
+        4.384,
+        4.44,
+        -1.735
+      ],
+      "yaw": 180,
+      "zone": "hall"
+    },
+    {
+      "model": "switch",
+      "at": [
+        3.844,
+        1.277,
+        3.911
+      ],
+      "yaw": -90,
+      "zone": "stairs"
+    },
+    {
+      "model": "switch",
+      "at": [
+        0.089,
+        4.394,
+        1.964
+      ],
+      "yaw": 180,
+      "zone": "stairs"
+    }
+  ],
+  "lights": [
+    {
+      "zone": "study",
+      "at": [
+        -4.14,
+        5.981,
+        -3.21
+      ],
+      "power": 1.2,
+      "radius": 4.58,
+      "color": "ffe6c3",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "study",
+      "at": [
+        -5.258,
+        4.35,
+        -4.51
+      ],
+      "power": 0.43,
+      "radius": 1.86,
+      "color": "ffce87",
+      "shadow": false,
+      "spot": 59,
+      "yaw": 0,
+      "pitch": -68
+    },
+    {
+      "zone": "study",
+      "at": [
+        -4.42,
+        5.8,
+        -2.52
+      ],
+      "power": 0.87,
+      "radius": 3.29,
+      "color": "ffd39c",
+      "shadow": false,
+      "spot": 66,
+      "yaw": 180,
+      "pitch": -46
+    },
+    {
+      "zone": "dining",
+      "at": [
+        -4.511,
+        2.019,
+        -2.912
+      ],
+      "power": 0.805,
+      "radius": 3.338,
+      "color": "ffdcaa",
+      "shadow": false,
+      "spot": 69,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "dining",
+      "at": [
+        -3.325,
+        2.019,
+        -2.912
+      ],
+      "power": 0.805,
+      "radius": 3.338,
+      "color": "ffdcaa",
+      "shadow": false,
+      "spot": 69,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "dining",
+      "at": [
+        -3.918,
+        2.517,
+        -2.912
+      ],
+      "power": 0.569,
+      "radius": 3.584,
+      "color": "ffe3c1",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "dining",
+      "at": [
+        -1.657,
+        2.512,
+        -4.413
+      ],
+      "power": 0.927,
+      "radius": 2.684,
+      "color": "ffdb9e",
+      "shadow": false,
+      "spot": 57,
+      "yaw": 0,
+      "pitch": -62
+    },
+    {
+      "zone": "kitchen",
+      "at": [
+        2.297,
+        1.984,
+        -2.781
+      ],
+      "power": 1.08,
+      "radius": 3.637,
+      "color": "ffdda3",
+      "shadow": false,
+      "spot": 69,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "kitchen",
+      "at": [
+        3.026,
+        2.611,
+        -3.715
+      ],
+      "power": 1.294,
+      "radius": 4.259,
+      "color": "fff1da",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "kitchen",
+      "at": [
+        5.568,
+        2.68,
+        -3.912
+      ],
+      "power": 0.839,
+      "radius": 3.544,
+      "color": "ffe2b1",
+      "shadow": false,
+      "spot": 56,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "living",
+      "at": [
+        -3.519,
+        2.698,
+        1.521
+      ],
+      "power": 1.354,
+      "radius": 4.736,
+      "color": "ffe5ba",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "living",
+      "at": [
+        -2.427,
+        1.554,
+        -0.124
+      ],
+      "power": 0.635,
+      "radius": 2.991,
+      "color": "ffca87",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "living",
+      "at": [
+        -5.812,
+        2.809,
+        2.233
+      ],
+      "power": 0.786,
+      "radius": 4.079,
+      "color": "ffda9c",
+      "shadow": false,
+      "spot": 65,
+      "yaw": -72,
+      "pitch": -47
+    },
+    {
+      "zone": "entry",
+      "at": [
+        0.178,
+        2.582,
+        3.818
+      ],
+      "power": 1.152,
+      "radius": 3.867,
+      "color": "ffe1b5",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "entry",
+      "at": [
+        0.132,
+        2.721,
+        0.083
+      ],
+      "power": 0.76,
+      "radius": 3.817,
+      "color": "ffdda8",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "entry",
+      "at": [
+        5.123,
+        2.54,
+        0.175
+      ],
+      "power": 0.787,
+      "radius": 3.611,
+      "color": "ffe2bc",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "washroom",
+      "at": [
+        5.372,
+        2.718,
+        3.561
+      ],
+      "power": 1.189,
+      "radius": 3.491,
+      "color": "ffebd5",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "washroom",
+      "at": [
+        6.102,
+        1.726,
+        3.046
+      ],
+      "power": 0.347,
+      "radius": 1.817,
+      "color": "ffe7c8",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "bedroom",
+      "at": [
+        -6.312,
+        4.079,
+        3.793
+      ],
+      "power": 0.448,
+      "radius": 1.971,
+      "color": "ffc98d",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "bedroom",
+      "at": [
+        -6.312,
+        4.079,
+        0.512
+      ],
+      "power": 0.448,
+      "radius": 1.971,
+      "color": "ffc98d",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "bedroom",
+      "at": [
+        -3.531,
+        5.827,
+        2.279
+      ],
+      "power": 1.006,
+      "radius": 4.199,
+      "color": "ffdfb7",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "ensuite",
+      "at": [
+        0.332,
+        5.918,
+        3.561
+      ],
+      "power": 1.189,
+      "radius": 3.491,
+      "color": "ffebd5",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "ensuite",
+      "at": [
+        1.062,
+        4.926,
+        3.046
+      ],
+      "power": 0.347,
+      "radius": 1.817,
+      "color": "ffe7c8",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "cinema",
+      "at": [
+        5.507,
+        5.789,
+        2.717
+      ],
+      "power": 0.943,
+      "radius": 3.727,
+      "color": "b9ccff",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "cinema",
+      "at": [
+        4.505,
+        5.422,
+        1.249
+      ],
+      "power": 0.67,
+      "radius": 2.366,
+      "color": "9473ff",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "cinema",
+      "at": [
+        5.363,
+        4.736,
+        4.525
+      ],
+      "power": 0.574,
+      "radius": 2.537,
+      "color": "4de0ed",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "hall",
+      "at": [
+        1.602,
+        5.801,
+        -3.196
+      ],
+      "power": 1.147,
+      "radius": 4.761,
+      "color": "ffdaac",
+      "shadow": true,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "hall",
+      "at": [
+        0.175,
+        5.689,
+        0.289
+      ],
+      "power": 0.779,
+      "radius": 3.613,
+      "color": "ffe1be",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "hall",
+      "at": [
+        6.182,
+        4.76,
+        -2.961
+      ],
+      "power": 0.512,
+      "radius": 2.752,
+      "color": "ffbd78",
+      "shadow": false,
+      "spot": 0,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "stairs",
+      "at": [
+        2.812,
+        5.174,
+        2.561
+      ],
+      "power": 0.793,
+      "radius": 4.729,
+      "color": "ffd399",
+      "shadow": false,
+      "spot": 56,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "stairs",
+      "at": [
+        2.812,
+        5.174,
+        1.046
+      ],
+      "power": 0.793,
+      "radius": 4.729,
+      "color": "ffd399",
+      "shadow": false,
+      "spot": 56,
+      "yaw": 0,
+      "pitch": -90
+    },
+    {
+      "zone": "stairs",
+      "at": [
+        2.812,
+        5.174,
+        -0.469
+      ],
+      "power": 0.793,
+      "radius": 4.729,
+      "color": "ffd399",
+      "shadow": false,
+      "spot": 56,
+      "yaw": 0,
+      "pitch": -90
+    }
+  ],
+  "models": {
+    "vanity": "res://scenes/furniture/vanity.tscn",
+    "wc": "res://scenes/furniture/wc.tscn",
+    "rain_shower": "res://scenes/furniture/rain_shower.tscn",
+    "towel": "res://scenes/furniture/towel.tscn",
+    "switch": "res://scenes/furniture/switch.tscn",
+    "fern": "res://scenes/furniture/fern.tscn",
+    "rubber_tree": "res://scenes/furniture/rubber_tree.tscn",
+    "dracaena": "res://scenes/furniture/dracaena.tscn",
+    "olive": "res://scenes/furniture/olive.tscn",
+    "small_rug": "res://scenes/furniture/small_rug.tscn",
+    "indigo_rug": "res://scenes/furniture/indigo_rug.tscn",
+    "woven_rug": "res://scenes/furniture/woven_rug.tscn",
+    "lamp": "res://scenes/furniture/lamp.tscn",
+    "poster_0": "res://scenes/furniture/poster_0.tscn",
+    "poster_1": "res://scenes/furniture/poster_1.tscn",
+    "poster_2": "res://scenes/furniture/poster_2.tscn",
+    "globe": "res://scenes/furniture/globe.tscn",
+    "downlight": "res://scenes/furniture/downlight.tscn",
+    "walnut_library": "res://scenes/furniture/walnut_library.tscn",
+    "studio_desk": "res://scenes/furniture/studio_desk.tscn",
+    "game_station": "res://scenes/furniture/game_station.tscn",
+    "ultrawide": "res://scenes/furniture/ultrawide.tscn",
+    "code_monitor": "res://scenes/furniture/code_monitor.tscn",
+    "landscape_monitor": "res://scenes/furniture/landscape_monitor.tscn",
+    "tower": "res://scenes/furniture/tower.tscn",
+    "mechanical_keys": "res://scenes/furniture/mechanical_keys.tscn",
+    "rgb_tower": "res://scenes/furniture/rgb_tower.tscn",
+    "game_controls": "res://scenes/furniture/game_controls.tscn",
+    "articulated_light": "res://scenes/furniture/articulated_light.tscn",
+    "notebooks": "res://scenes/furniture/notebooks.tscn",
+    "tea_cup": "res://scenes/furniture/tea_cup.tscn",
+    "task_chair": "res://scenes/furniture/task_chair.tscn",
+    "gaming_chair": "res://scenes/furniture/gaming_chair.tscn",
+    "whiteboard": "res://scenes/furniture/whiteboard.tscn",
+    "foundation": "res://scenes/building/foundation.tscn",
+    "gallery_slab": "res://scenes/building/gallery_slab.tscn",
+    "flat_roof": "res://scenes/building/flat_roof.tscn",
+    "door_entry": "res://scenes/doors/door_entry.tscn",
+    "front": "res://scenes/building/front.tscn",
+    "rear": "res://scenes/building/rear.tscn",
+    "west": "res://scenes/building/west.tscn",
+    "east": "res://scenes/building/east.tscn",
+    "wash_side": "res://scenes/building/wash_side.tscn",
+    "door_washroom": "res://scenes/doors/door_washroom.tscn",
+    "wash_front": "res://scenes/building/wash_front.tscn",
+    "door_ensuite": "res://scenes/doors/door_ensuite.tscn",
+    "door_bedroom": "res://scenes/doors/door_bedroom.tscn",
+    "master_wall": "res://scenes/building/master_wall.tscn",
+    "suite_rear": "res://scenes/building/suite_rear.tscn",
+    "suite_side": "res://scenes/building/suite_side.tscn",
+    "library_back": "res://scenes/building/library_back.tscn",
+    "door_study": "res://scenes/doors/door_study.tscn",
+    "study_wall": "res://scenes/building/study_wall.tscn",
+    "cinema_side": "res://scenes/building/cinema_side.tscn",
+    "door_cinema": "res://scenes/doors/door_cinema.tscn",
+    "cinema_front": "res://scenes/building/cinema_front.tscn",
+    "upper_front": "res://scenes/building/upper_front.tscn",
+    "door_terrace": "res://scenes/doors/door_terrace.tscn",
+    "upper_rear": "res://scenes/building/upper_rear.tscn",
+    "upper_west": "res://scenes/building/upper_west.tscn",
+    "upper_east": "res://scenes/building/upper_east.tscn",
+    "oak_stairs": "res://scenes/building/oak_stairs.tscn",
+    "balcony": "res://scenes/building/balcony.tscn",
+    "linen_drape_0": "res://scenes/furniture/linen_drape_0.tscn",
+    "linen_drape_1": "res://scenes/furniture/linen_drape_1.tscn",
+    "linen_drape_2": "res://scenes/furniture/linen_drape_2.tscn",
+    "linen_drape_3": "res://scenes/furniture/linen_drape_3.tscn",
+    "linen_drape_4": "res://scenes/furniture/linen_drape_4.tscn",
+    "linen_drape_5": "res://scenes/furniture/linen_drape_5.tscn",
+    "wash_floor": "res://scenes/building/wash_floor.tscn",
+    "suite_floor": "res://scenes/building/suite_floor.tscn",
+    "dining_chair": "res://scenes/furniture/dining_chair.tscn",
+    "dining_table": "res://scenes/furniture/dining_table.tscn",
+    "fridge": "res://scenes/furniture/fridge.tscn",
+    "cook_wall": "res://scenes/furniture/cook_wall.tscn",
+    "pantry": "res://scenes/furniture/pantry.tscn",
+    "microwave": "res://scenes/furniture/microwave.tscn",
+    "island": "res://scenes/furniture/island.tscn",
+    "stool": "res://scenes/furniture/stool.tscn",
+    "coffee_bar": "res://scenes/furniture/coffee_bar.tscn",
+    "linen_sectional": "res://scenes/furniture/linen_sectional.tscn",
+    "travertine_table": "res://scenes/furniture/travertine_table.tscn",
+    "media_wall": "res://scenes/furniture/media_wall.tscn",
+    "lounge_tv": "res://scenes/furniture/lounge_tv.tscn",
+    "floor_mirror": "res://scenes/furniture/floor_mirror.tscn",
+    "shoe_bench": "res://scenes/furniture/shoe_bench.tscn",
+    "shoe_cabinet": "res://scenes/furniture/shoe_cabinet.tscn",
+    "entry_mat": "res://scenes/furniture/entry_mat.tscn",
+    "wool_carpet": "res://scenes/furniture/wool_carpet.tscn",
+    "platform_bed": "res://scenes/furniture/platform_bed.tscn",
+    "night_table": "res://scenes/furniture/night_table.tscn",
+    "bedside_lamp": "res://scenes/furniture/bedside_lamp.tscn",
+    "wardrobe": "res://scenes/furniture/wardrobe.tscn",
+    "cinema_wall": "res://scenes/furniture/cinema_wall.tscn",
+    "beanbag": "res://scenes/furniture/beanbag.tscn",
+    "cinema_screen": "res://scenes/furniture/cinema_screen.tscn",
+    "controller": "res://scenes/furniture/controller.tscn",
+    "wicker": "res://scenes/furniture/wicker.tscn",
+    "side_table": "res://scenes/furniture/side_table.tscn",
+    "grounds": "res://scenes/garden/grounds.tscn",
+    "canopy": "res://scenes/building/canopy.tscn",
+    "wildflowers": "res://scenes/garden/wildflowers.tscn",
+    "tree_0": "res://scenes/garden/tree_0.tscn",
+    "tree_1": "res://scenes/garden/tree_1.tscn",
+    "tree_2": "res://scenes/garden/tree_2.tscn"
+  }
+}

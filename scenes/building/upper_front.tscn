@@ -1,0 +1,185 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/upper_front.glb" id="1"]
+[ext_resource type="Script" path="res://scripts/world/asset.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="Shape_0"]
+size = Vector3(0.574, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_1"]
+size = Vector3(4.426, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_2"]
+size = Vector3(1.552, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_3"]
+size = Vector3(1.604, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_4"]
+size = Vector3(0.9785, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_5"]
+size = Vector3(1.457, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_6"]
+size = Vector3(0.783, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_7"]
+size = Vector3(2.091, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_8"]
+size = Vector3(0.5345, 3, 0.2)
+
+[sub_resource type="BoxOccluder3D" id="Solid_0"]
+size = Vector3(0.56539, 2.955, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_1"]
+size = Vector3(4.35961, 0.201925, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_2"]
+size = Vector3(4.35961, 0.09062, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_3"]
+size = Vector3(1.52872, 2.955, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_4"]
+size = Vector3(1.57994, 0.381195, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_5"]
+size = Vector3(1.57994, 1.58585, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_6"]
+size = Vector3(0.963822, 2.955, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_7"]
+size = Vector3(1.435145, 0.201925, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_8"]
+size = Vector3(1.435145, 0.09062, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_9"]
+size = Vector3(0.771255, 2.955, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_10"]
+size = Vector3(2.059635, 0.27186, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_11"]
+size = Vector3(2.059635, 0.83528, 0.197)
+
+[sub_resource type="BoxOccluder3D" id="Solid_12"]
+size = Vector3(0.526482, 2.955, 0.197)
+
+[node name="upper_front" type="StaticBody3D"]
+script = ExtResource("2")
+
+[node name="Visual" parent="." instance=ExtResource("1")]
+
+[node name="Collision_0" type="CollisionShape3D" parent="."]
+position = Vector3(0.287, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_0")
+
+[node name="Collision_1" type="CollisionShape3D" parent="."]
+position = Vector3(2.787, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_1")
+
+[node name="Collision_2" type="CollisionShape3D" parent="."]
+position = Vector3(5.776, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_2")
+
+[node name="Collision_3" type="CollisionShape3D" parent="."]
+position = Vector3(7.354, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_3")
+
+[node name="Collision_4" type="CollisionShape3D" parent="."]
+position = Vector3(8.64525, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_4")
+
+[node name="Collision_5" type="CollisionShape3D" parent="."]
+position = Vector3(9.863, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_5")
+
+[node name="Collision_6" type="CollisionShape3D" parent="."]
+position = Vector3(10.983, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_6")
+
+[node name="Collision_7" type="CollisionShape3D" parent="."]
+position = Vector3(12.42, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_7")
+
+[node name="Collision_8" type="CollisionShape3D" parent="."]
+position = Vector3(13.73275, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_8")
+
+[node name="Opaque_0" type="OccluderInstance3D" parent="."]
+position = Vector3(0.287, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_0")
+
+[node name="Opaque_1" type="OccluderInstance3D" parent="."]
+position = Vector3(2.787, 2.8975, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_1")
+
+[node name="Opaque_2" type="OccluderInstance3D" parent="."]
+position = Vector3(2.787, 0.046, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_2")
+
+[node name="Opaque_3" type="OccluderInstance3D" parent="."]
+position = Vector3(5.776, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_3")
+
+[node name="Opaque_4" type="OccluderInstance3D" parent="."]
+position = Vector3(7.354, 2.8065, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_4")
+
+[node name="Opaque_5" type="OccluderInstance3D" parent="."]
+position = Vector3(7.354, 0.805, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_5")
+
+[node name="Opaque_6" type="OccluderInstance3D" parent="."]
+position = Vector3(8.64525, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_6")
+
+[node name="Opaque_7" type="OccluderInstance3D" parent="."]
+position = Vector3(9.863, 2.8975, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_7")
+
+[node name="Opaque_8" type="OccluderInstance3D" parent="."]
+position = Vector3(9.863, 0.046, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_8")
+
+[node name="Opaque_9" type="OccluderInstance3D" parent="."]
+position = Vector3(10.983, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_9")
+
+[node name="Opaque_10" type="OccluderInstance3D" parent="."]
+position = Vector3(12.42, 2.862, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_10")
+
+[node name="Opaque_11" type="OccluderInstance3D" parent="."]
+position = Vector3(12.42, 0.424, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_11")
+
+[node name="Opaque_12" type="OccluderInstance3D" parent="."]
+position = Vector3(13.73275, 1.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+occluder = SubResource("Solid_12")

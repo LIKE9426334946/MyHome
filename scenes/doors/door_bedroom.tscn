@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/door_bedroom.glb" id="1"]
+[ext_resource type="Script" path="res://scripts/world/asset.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="Shape_0"]
+size = Vector3(1.073, 2.268, 0.062)
+
+[node name="door_bedroom" type="AnimatableBody3D"]
+script = ExtResource("2")
+sync_to_physics = false
+
+[node name="Visual" parent="." instance=ExtResource("1")]
+
+[node name="Collision_0" type="CollisionShape3D" parent="."]
+position = Vector3(0.5365, 1.139, 0)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_0")

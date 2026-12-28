@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/balcony.glb" id="1"]
+[ext_resource type="Script" path="res://scripts/world/asset.gd" id="2"]
+
+[sub_resource type="BoxShape3D" id="Shape_0"]
+size = Vector3(8.005, 0.239, 2.227)
+
+[sub_resource type="BoxShape3D" id="Shape_1"]
+size = Vector3(8.005, 1.165, 0.095)
+
+[sub_resource type="BoxShape3D" id="Shape_2"]
+size = Vector3(0.09, 1.16, 2.227)
+
+[sub_resource type="BoxShape3D" id="Shape_3"]
+size = Vector3(0.09, 1.16, 2.227)
+
+[node name="balcony" type="StaticBody3D"]
+script = ExtResource("2")
+
+[node name="Visual" parent="." instance=ExtResource("1")]
+
+[node name="Collision_0" type="CollisionShape3D" parent="."]
+position = Vector3(2.9825, -0.1195, -6.5135)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_0")
+
+[node name="Collision_1" type="CollisionShape3D" parent="."]
+position = Vector3(2.9825, 0.5825, -7.567)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_1")
+
+[node name="Collision_2" type="CollisionShape3D" parent="."]
+position = Vector3(-0.96, 0.58, -6.5135)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_2")
+
+[node name="Collision_3" type="CollisionShape3D" parent="."]
+position = Vector3(6.925, 0.58, -6.5135)
+rotation_degrees = Vector3(0, 0, 0)
+shape = SubResource("Shape_3")
