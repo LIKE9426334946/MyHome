@@ -68,6 +68,16 @@ func _process(_delta: float) -> void:
 		surface.set_surface_override_material(slot,reflection)
 	last_frame=now
 	previous=p
+	# Share weather changes without enabling expensive GI in the reflection.
+	var outside := surface.get_world_3d().environment
+	if lens.environment and outside:
+		lens.environment.fog_mode = outside.fog_mode
+		lens.environment.fog_density = outside.fog_density
+		lens.environment.fog_depth_begin = outside.fog_depth_begin
+		lens.environment.fog_depth_end = outside.fog_depth_end
+		lens.environment.fog_depth_curve = outside.fog_depth_curve
+		lens.environment.fog_light_color = outside.fog_light_color
+		lens.environment.fog_sky_affect = outside.fog_sky_affect
 	lens.global_position=surface.to_global(center+Vector3(p.x,p.y,-p.z))
 	lens.global_basis=surface.global_basis.rotated(Vector3.UP,PI)
 	var near_clip:=p.z+.015

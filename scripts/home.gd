@@ -2,7 +2,11 @@ extends Node3D
 
 func _ready() -> void:
 	$Focus.setup($Property,$Player)
-	$HUD.setup($Player,$Focus,$Sky)
+	$Weather.setup($Sky,$Property,$Player)
+	var args := OS.get_cmdline_user_args()
+	if "--snow" in args or "--snow-full" in args:
+		$Weather.set_snowing(true, "--snow-full" in args)
+	$HUD.setup($Player,$Focus,$Sky,$Weather)
 	if OS.get_cmdline_user_args().has("--benchmark"):
 		var benchmark:=Node.new()
 		benchmark.set_script(load("res://tests/benchmark.gd"))
@@ -21,5 +25,5 @@ func snapshot() -> Dictionary:
 	var leaves := {}
 	for key in $Focus.doors:
 		leaves[key] = $Focus.doors[key].opened
-	return {"version":1,"position":$Player.position,"yaw":$Player.rotation.y,
+	return {"version":2,"position":$Player.position,"yaw":$Player.rotation.y,"weather":$Weather.snapshot(),
 		"pitch":$Player/Eye.rotation.x,"doors":leaves,"lights":$Property/Lighting.states.duplicate()}

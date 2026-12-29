@@ -8,6 +8,13 @@ const UI_FONT := ["Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","Sim
 var player
 var focus
 var sky_node
+var weather
+var weather_panel: VBoxContainer
+var weather_label: Label
+var weather_buttons: Array[Button] = []
+var depth_bar: ProgressBar
+var weather_notice: Label
+var notice_seconds := 0.0
 var overlay: ColorRect
 var reticle: Panel
 var prompt: PanelContainer
@@ -60,10 +67,11 @@ func _button(caption: String, action: Callable, primary := false) -> Button:
 	b.pressed.connect(action)
 	return b
 
-func setup(viewer: CharacterBody3D, interactor: Node, climate: WorldEnvironment) -> void:
+func setup(viewer: CharacterBody3D, interactor: Node, climate: WorldEnvironment, outdoor: Node) -> void:
 	player = viewer
 	focus = interactor
 	sky_node = climate
+	weather = outdoor
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	font.font_names = PackedStringArray(UI_FONT)
 	test_mode = DisplayServer.get_name()=="headless" or OS.get_cmdline_user_args().has("--qa") or OS.get_cmdline_user_args().has("--benchmark")
@@ -104,9 +112,85 @@ func setup(viewer: CharacterBody3D, interactor: Node, climate: WorldEnvironment)
 	detail.position = Vector2(18,18)
 	detail.add_theme_stylebox_override("normal",_box(Color(.04,.08,.07,.73),7,9))
 	detail.visible = false
+	_create_notice()
 	_create_overlay()
+	weather.changed.connect(_weather_changed)
+	weather.settled.connect(_weather_settled)
 	if not test_mode:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		_announce("F6   切换晴雪     ·     F7   立即积满", 5.)
+
+func _create_notice() -> void:
+	var anchor := CenterContainer.new()
+	add_child(anchor)
+	anchor.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
+	anchor.offset_top = 36
+	anchor.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	weather_notice = _label("",17,PAPER)
+	weather_notice.add_theme_stylebox_override("normal",_box(Color(.047,.104,.117,.85),12,13))
+	weather_notice.visible = false
+	anchor.add_child(weather_notice)
+
+func _announce(message: String, seconds := 2.85) -> void:
+	notice_seconds = seconds
+	weather_notice.text = "  " + message + "  "
+
+func _weather_changed() -> void:
+	_update_weather_panel()
+	if weather.snowing:
+		_announce("正在下雪     ·     " + ("庭院已积满雪" if weather.coverage >= 1. else "积雪正在变厚"))
+	else:
+		_announce("转为晴天" + ("     ·     积雪将逐渐融化" if weather.coverage > 0. else ""))
+
+func _weather_settled() -> void:
+	_announce("庭院已积满雪" if weather.snowing else "庭院的雪已融化")
+
+func _create_weather_panel(column: VBoxContainer) -> void:
+	weather_panel = VBoxContainer.new()
+	weather_panel.add_theme_constant_override("separation",10)
+	column.add_child(weather_panel)
+	var heading := HBoxContainer.new()
+	weather_panel.add_child(heading)
+	var caption := _label("庭院天气",18)
+	caption.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.add_child(caption)
+	weather_label = _label("",16,MUTED)
+	heading.add_child(weather_label)
+	depth_bar = ProgressBar.new()
+	depth_bar.show_percentage = false
+	depth_bar.max_value = 1.
+	depth_bar.step = .001
+	depth_bar.custom_minimum_size.y = 5
+	depth_bar.add_theme_stylebox_override("background",_box(Color("e3e5db"),3))
+	depth_bar.add_theme_stylebox_override("fill",_box(Color("699aaa"),3))
+	weather_panel.add_child(depth_bar)
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation",8)
+	weather_panel.add_child(row)
+	for i in 3:
+		var action: Callable = weather.set_snowing.bind(i != 0, i == 2)
+		var button := _button(["晴天","下雪","立即积满"][i], action)
+		button.name = ["Clear","Snow","Fill"][i]
+		button.custom_minimum_size.y = 42
+		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		button.add_theme_font_size_override("font_size",17)
+		weather_buttons.append(button)
+		row.add_child(button)
+	_update_weather_panel()
+
+func _update_weather_panel() -> void:
+	var state := "正在积雪" if weather.coverage < 1. else "已积满"
+	if not weather.snowing:
+		state = "正在融雪" if weather.coverage > 0. else "无积雪"
+	weather_label.text = "%s   %.1f cm" % [state, weather.depth_cm()]
+	depth_bar.value = weather.coverage
+	for i in 2:
+		var selected: bool = (i == 1) == weather.snowing
+		var button := weather_buttons[i]
+		button.add_theme_stylebox_override("normal",_box(INK if selected else Color("edece1"),10))
+		button.add_theme_stylebox_override("hover",_box(Color("31574d") if selected else Color("e0e5d9"),10))
+		for key in ["font_color","font_hover_color","font_focus_color"]:
+			button.add_theme_color_override(key, PAPER if selected else INK)
 
 func _create_overlay() -> void:
 	overlay = ColorRect.new()
@@ -139,13 +223,14 @@ func _create_overlay() -> void:
 	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	brand.add_child(title)
 	brand.add_child(_label("已暂停",16,MUTED))
+	_create_weather_panel(column)
 	menu = VBoxContainer.new()
 	column.add_child(menu)
 	menu.add_theme_constant_override("separation",11)
 	menu.add_child(_button("继续游戏",func(): pause(false),true))
 	menu.add_child(_button("设置",func(): open_settings(true)))
 	menu.add_child(_button("退出游戏",func(): get_tree().quit()))
-	var tips := _label("WASD  移动    Shift  奔跑    Space  跳跃\nE  交互    F11  全屏    Esc  返回",15,MUTED)
+	var tips := _label("WASD  移动    Shift  奔跑    Space  跳跃\nE  交互    F11  全屏    Esc  返回\nF6  切换晴雪    F7  立即积满",15,MUTED)
 	tips.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	tips.add_theme_constant_override("line_spacing",7)
 	tips.custom_minimum_size.y = 66
@@ -219,6 +304,7 @@ func _save() -> void:
 
 func open_settings(on: bool) -> void:
 	settings_open = on
+	weather_panel.visible = not on
 	menu.visible = not on
 	settings.visible = on
 	if not on:
@@ -226,6 +312,9 @@ func open_settings(on: bool) -> void:
 
 func pause(on: bool) -> void:
 	open_settings(false)
+	if on:
+		_update_weather_panel()
+		notice_seconds = 0.
 	get_tree().paused = on
 	overlay.visible = on
 	reticle.visible = not on
@@ -246,10 +335,18 @@ func _input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 		elif event.keycode == KEY_F3:
 			show_stats = not show_stats
+		elif event.keycode == KEY_F6 or event.keycode == KEY_F7:
+			var fill: bool = event.keycode == KEY_F7
+			weather.set_snowing(fill or not weather.snowing, fill)
+			get_viewport().set_input_as_handled()
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	if not focus:
 		return
+	if not get_tree().paused and notice_seconds > 0.:
+		notice_seconds = maxf(0., notice_seconds-delta)
+		weather_notice.modulate.a = clampf(notice_seconds/.55,0.,1.)
+	weather_notice.visible = notice_seconds > 0. and not get_tree().paused
 	prompt.visible = not get_tree().paused and not focus.prompt.is_empty()
 	if prompt.visible:
 		prompt_label.text = focus.prompt + " "

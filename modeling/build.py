@@ -21,5 +21,7 @@ if '--surfaces-only' not in args:
     upper.build()
     landscape.build()
     kit.save()
+    import winter
+    winter.build(kit.layout['garden'])
     import floorplan
     floorplan.draw()

@@ -165,8 +165,7 @@ def stairwell():
     place('oak_stairs',0,0,zone='stairs',kind='building')
 
 def deck():
-    x0,x1=-1.02,6.985
-    y0,y1=5.4,7.627
+    x0,x1,y0,y1=BALCONY
     w=x1-x0;d=y1-y0
     def draw():
         bounds(x0,x1,y0,y1,-.239,-.049,'Plaster',.009)
@@ -200,7 +199,7 @@ def build():
     slab('foundation',[(-7,7,-5.4,5.4)],0)
     slab('gallery_slab',[(-7,a['left'],-5.4,5.4),(a['right'],7,-5.4,5.4),
                          (a['left'],a['right'],-5.4,a['start']),(a['left'],a['right'],a['end'],5.4)],LEVEL)
-    slab('flat_roof',[(-7.45,7.45,-5.82,5.83)],LEVEL*2,True)
+    slab('flat_roof',[ROOF],LEVEL*2,True)
     wall('front',-7,-5.3,7,[window(-4.08,4.87),door(.175,'entry',1.368,-1),window(2.776,1.608,1.16,2.73),window(5.538,1.57,1.707,2.589,'Shower')],outer=True,inside=1)
     wall('rear',-7,5.3,7,[window(-4.576,3.94),window(2.44,3.29,1.129,2.339)],outer=True)
     wall('west',-6.9,SOUTH,NORTH,[window(2.661,4.011)],north=True,outer=True)

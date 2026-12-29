@@ -59,12 +59,14 @@ Invoke-HomeTool $Godot @("--headless","--path",".","--import")
 switch ($Task) {
     "Play" { Invoke-HomeTool $Godot @("--path",".") }
     "Check" {
-        foreach ($case in @("walkthrough","physics","interface")) {
+        foreach ($case in @("walkthrough","physics","interface","weather")) {
             Invoke-HomeTool $Godot @("--headless","--path",".","--fixed-fps","60","--script","res://tests/$case.gd","--","--qa")
         }
+        Invoke-HomeTool $Godot @("--headless","--path",".","--fixed-fps","60","--script","res://tests/walkthrough.gd","--","--qa","--snow-full")
     }
     "CheckUI" {
         Invoke-HomeTool $Godot @("--path",".","--script","res://tests/interface.gd","--","--qa")
+        Invoke-HomeTool $Godot @("--path",".","--fixed-fps","60","--script","res://tests/snow_render.gd","--","--qa")
     }
     "Export" {
         New-Item -ItemType Directory -Path build -Force | Out-Null

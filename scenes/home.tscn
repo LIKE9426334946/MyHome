@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" path="res://scenes/player.tscn" id="4"]
 [ext_resource type="Script" path="res://scripts/interaction/focus.gd" id="5"]
 [ext_resource type="Script" path="res://scripts/ui/hud.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/weather/weather.gd" id="7"]
 
 [node name="MyHome" type="Node3D"]
 script = ExtResource("3")
@@ -21,6 +22,9 @@ rotation_degrees = Vector3(0, 18, 0)
 
 [node name="Focus" type="Node" parent="."]
 script = ExtResource("5")
+
+[node name="Weather" type="Node3D" parent="."]
+script = ExtResource("7")
 
 [node name="HUD" type="CanvasLayer" parent="."]
 script = ExtResource("6")

@@ -20,3 +20,15 @@ ENSUITE_Y, ENSUITE_X = -2.04, 1.82
 GAME_X, GAME_Y = 3.92, 1.66
 SEED=7319
 TEXEL=1024
+
+# 露天区域与积雪共用的尺寸。矩形依次为 X 最小值、最大值、Y 最小值、最大值。
+ROOF = (-7.45, 7.45, -5.82, 5.83)
+BALCONY = (-1.02, 6.985, 5.4, 7.627)
+PORCH_CENTER = (.181, -6.20, 2.814)
+PORCH_SIZE = (3.324, 1.774, .169)
+PAVERS = [(.167, -6.38-i*.764, -.087) for i in range(10)]
+PAVER_SIZE = (1.546, .702, .094)
+LAWN_Z = -.107
+BOLLARDS = [(x, y) for x in (-1.41, 1.791) for y in (-6.682, -8.387, -10.79)]
+SNOW_FIELD = 32.0
+SNOW_DEPTH = .12

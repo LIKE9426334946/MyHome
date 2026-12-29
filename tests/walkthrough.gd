@@ -27,6 +27,8 @@ func _begin() -> void:
 	previous = player.position
 	physics_frame.connect(_measure)
 	await ticks_wait(10)
+	if "--snow-full" in OS.get_cmdline_user_args():
+		check(home.get_node("Weather").coverage == 1., "winter route starts in full snow")
 	check(player.is_on_floor(), "spawn grounded")
 	check(abs(player.global_position.y)<.02,"ground level")
 	check(is_equal_approx(player.eye.fov,75.0),"75 degree FOV")
@@ -152,6 +154,8 @@ func _begin() -> void:
 	check(switched.size()==home.get_node("Property/Lighting").states.size(),"all circuits operated")
 	check(min_y>-.17 and max_y<3.29,"no floor fall-through")
 	var saved: Dictionary=home.snapshot()
+	if "--snow-full" in OS.get_cmdline_user_args():
+		check(saved.weather.snowing and saved.weather.coverage == 1., "full snow maintained through route")
 	check(saved.doors.values().count(false)==7,"all seven doors closed at end")
 	print("ROUTE ",rooms)
 	print("RESULT ", "FAIL" if failed else "PASS","  checks=",checks,"  distance_m=",snapped(length_m,.01),

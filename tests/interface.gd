@@ -33,6 +33,15 @@ func capture(file: String) -> void:
 		await frames(12)
 		root.get_texture().get_image().save_png(OS.get_environment("MYHOME_QA").path_join(file+".png"))
 
+func click_button(button: Button) -> void:
+	for down in [true,false]:
+		var event := InputEventMouseButton.new()
+		event.button_index = MOUSE_BUTTON_LEFT
+		event.pressed = down
+		event.position = button.get_global_rect().get_center()
+		root.push_input(event,true)
+		await frames(3)
+
 func run() -> void:
 	graphical=DisplayServer.get_name()!="headless"
 	house=load("res://scenes/home.tscn").instantiate()
@@ -61,6 +70,14 @@ func run() -> void:
 	await key(KEY_ESCAPE)
 	check(paused and not hud.reticle.visible and hud.overlay.visible,"escape pause")
 	await capture("pause")
+	var weather = house.get_node("Weather")
+	await click_button(hud.weather_buttons[1])
+	check(weather.snowing and paused and weather.coverage==0., "choose snow while paused")
+	await click_button(hud.weather_buttons[2])
+	check(weather.coverage==1. and hud.depth_bar.value==1., "fill yard from weather panel")
+	await capture("pause_snow")
+	await click_button(hud.weather_buttons[0])
+	check(not weather.snowing and weather.coverage==1., "choose sunny while paused")
 	var pos: Vector3=player.position
 	Input.action_press("walk_forward")
 	await frames(16)
@@ -80,6 +97,11 @@ func run() -> void:
 	hud.menu.get_child(0).pressed.emit()
 	await frames()
 	check(not paused and hud.reticle.visible and not hud.overlay.visible,"resume button")
+	await key(KEY_F6)
+	check(weather.snowing and hud.weather_notice.visible, "F6 and notification")
+	await capture("snow_notice")
+	await key(KEY_F7)
+	check(weather.snowing and weather.coverage==1., "F7 deep snow")
 	await key(KEY_F11)
 	await frames(18)
 	check(hud.fullscreen and (not graphical or DisplayServer.window_get_mode()==DisplayServer.WINDOW_MODE_FULLSCREEN),"F11 fullscreen")

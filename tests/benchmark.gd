@@ -82,9 +82,25 @@ func run() -> void:
 	report={"device":RenderingServer.get_video_adapter_name(),"os":OS.get_name(),
 		"driver":RenderingServer.get_current_rendering_driver_name(),"method":RenderingServer.get_current_rendering_method(),
 		"resolution":str(actual),"window":str(window.size),"scale":viewport.scaling_3d_scale,"engine":Engine.get_version_info().string,
-		"warmup_s":warmup,"sample_s":seconds,"gi":env.sdfgi_enabled,"ao":env.ssao_enabled,"views":{}}
+		"warmup_s":warmup,"sample_s":seconds,"gi":env.sdfgi_enabled,"ao":env.ssao_enabled,
+		"version":ProjectSettings.get_setting("application/config/version"),
+		"weather_start":world.get_node("Weather").snapshot(),"views":{}}
 	print("BENCH ",report)
-	for view in VIEWS:
+	var views := VIEWS.duplicate()
+	var player = world.get_node("Player")
+	if "--snow-full" in cfg:
+		views.append(["snow_walk",Vector3(.17,1.55,7.5),Vector3(.17,.12,5.)])
+	for view in views:
+		var walking: bool = view[0] == "snow_walk"
+		if walking:
+			# Start a final pass on the path. Use the actual walker and its
+			# ground contact so frame times include stamp-atlas redraws.
+			player.position = Vector3(.17,0.,7.5)
+			player.velocity = Vector3.ZERO
+			player.rotation = Vector3.ZERO
+			player.reset_physics_interpolation()
+			player.enabled = true
+			Input.action_press("walk_back")
 		cam.position=view[1]
 		cam.look_at(view[2])
 		var bearing:=cam.rotation
@@ -105,6 +121,14 @@ func run() -> void:
 				cpu+=RenderingServer.viewport_get_measured_render_time_cpu(viewport.get_viewport_rid())
 			prev=now
 			if t>=seconds+warmup and samples.size()>4:break
+			if walking:
+				if player.position.z >= 12.82:
+					Input.action_release("walk_back")
+					Input.action_press("walk_forward")
+				elif player.position.z <= 7.45:
+					Input.action_release("walk_forward")
+					Input.action_press("walk_back")
+				cam.position = player.eye.global_position
 			cam.rotation=bearing+Vector3(.035*sin(t*1.26),.357*sin(t*1.52),0)
 		all.append_array(samples)
 		var data:=summary(samples)
@@ -112,11 +136,21 @@ func run() -> void:
 		data["mean_cpu_ms"]=snapped(cpu/samples.size(),.01)
 		data["draw_calls"]=Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME)
 		data["primitives"]=Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME)
+		if walking:
+			Input.action_release("walk_forward")
+			Input.action_release("walk_back")
+			data["footprints"] = world.get_node("Weather").pack.tracks.marks.size()
+			if data.footprints < 3:
+				push_error("Walking pass did not produce tracks")
+				get_tree().quit(1)
+				return
 		report.views[view[0]]=data
 		print("SAMPLE ",view[0]," ",data)
 	report["overall"]=summary(all)
+	report["weather_end"]=world.get_node("Weather").snapshot()
 	print("TOTAL ",report.overall)
-	var file:=FileAccess.open(out_dir.path_join("benchmark.json"),FileAccess.WRITE)
+	var filename := "benchmark_snow.json" if "--snow-full" in cfg else "benchmark.json"
+	var file:=FileAccess.open(out_dir.path_join(filename),FileAccess.WRITE)
 	if file:
 		file.store_string(JSON.stringify(report,"  "))
 		file.close()

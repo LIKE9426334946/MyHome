@@ -3,21 +3,47 @@ from details import *
 from kit import make,hit,place
 from config import *
 
+def trunk_mesh(points,base):
+    # Join adjoining rings instead of capping each segment. Snow on an exposed
+    # cap at a trunk bend would otherwise look like a cut straight through it.
+    verts,faces,uv=[],[],[]
+    sides=24
+    for k,(a,b) in enumerate(zip(points,points[1:])):
+        before=Vector(points[max(0,k-1)])
+        after=Vector(points[min(len(points)-1,k+2)])
+        a,b=Vector(a),Vector(b)
+        for step in range(7 if k==len(points)-2 else 6):
+            t=step/6
+            p=(2*a+(-before+b)*t+(2*before-5*a+4*b-after)*t*t+
+               (-before+3*a-3*b+after)*t*t*t)*.5
+            r=base*(1.16-.232*(k+t)+.23*math.exp(-p.z*6))
+            for i in range(sides+1):
+                phi=2*pi*i/sides
+                v=r*(1+.052*cos(phi*7+.3*p.z)+.031*sin(phi*11-.32*p.z))
+                verts.append((p.x+v*cos(phi),p.y+v*sin(phi),p.z))
+                uv.append((p.z*.39,phi*base*2.1))
+                if (k or step) and i:
+                    n=len(verts)-1
+                    faces.append((n-sides-2,n-sides-1,n,n-1))
+    mesh(verts,faces,'Bark',uv)
+    mesh(verts[-sides-1:-1],[tuple(range(sides))],'Bark')
+
 def tree(height,spread,style):
     base=height*.028
-    tilt=.11*height
     trunk=[(0,0,0),(-.029*height,0,height*.19),(.015*height,.023*height,height*.358),
            (.055*height,-.017*height,height*.648),(.038*height,.008*height,height*.918)]
-    for i in range(4):
-        beam(trunk[i],trunk[i+1],base*(1.16-.227*i),'Bark',12,base*(.94-.224*i))
+    trunk_mesh(trunk,base)
     for i in range(6):
         a=pi*i/3+.13
-        beam((0,0,.38),(base*2.41*cos(a),base*2.41*sin(a),.027),base*.61,'Bark',9,.044)
+        with at(rot=math.degrees(a)):
+            beam((base*.42,0,.32),(base*1.59,0,.078),base*.659,'Bark',10,.081)
+            beam((base*1.44,0,.1),(base*2.72,.079,-.023),.094,'Bark',10,.033)
     for i in range(17):
         level=i/17
         angle=i*137.53+rng.uniform(-20,20)
         z0=(.265+.535*level)*height
-        start=Vector(trunk[1]).lerp(Vector(trunk[2]),(z0/height-.19)/.168) if z0<height*.358 else Vector(trunk[2]).lerp(Vector(trunk[3]),min(1,(z0/height-.358)/.29))
+        a,b=next((a,b) for a,b in zip(trunk,trunk[1:]) if a[2]<=z0<=b[2])
+        start=Vector(a).lerp(Vector(b),(z0-a[2])/(b[2]-a[2]))
         start.z=z0
         with at(start,angle):
             reach=spread*(1.05-level*.597)*rng.uniform(.67,1.19)
@@ -33,17 +59,17 @@ def tree(height,spread,style):
                     hue=style[rng.randrange(len(style))]
                     w=spread*rng.uniform(.602,1.117)
                     with at(leaf,(rng.uniform(-46,57),rng.uniform(-34,57),rng.uniform(0,360))):
-                        grid(1,1,lambda u,v:((u-.5)*w,.16*w*sin(v*pi),(v-.48)*w),'Crown'+str(hue))
+                        grid(2,2,lambda u,v:((u-.5)*w,.14*w*sin(v*pi)*(.51+.49*sin(u*pi)),
+                                             (v-.48)*w+.056*w*sin(u*pi)),'Crown'+str(hue))
 
 def yard():
-    box((0,0,-.226),(134,134,.238),'Grass')
-    for i in range(10):
-        box((.167,-6.38-i*.764,-.087),(1.546,.702,.094),'Paver',.017)
+    box((0,0,LAWN_Z-.119),(134,134,.238),'Grass')
+    for p in PAVERS:
+        box(p,PAVER_SIZE,'Paver',.017)
     bounds(-1.46,1.848,-6.808,-5.398,-.141,-.019,'Travertine',.012)
-    for x in [-1.41,1.791]:
-        for y in [-6.682,-8.387,-10.79]:
-            cyl((x,y,.204),.067,.601,'Carbon',18,bevel=.011)
-            cyl((x,y,.407),.071,.093,'Halo',18)
+    for x,y in BOLLARDS:
+        cyl((x,y,.204),.067,.601,'Carbon',18,bevel=.011)
+        cyl((x,y,.407),.071,.093,'Halo',18)
     for a in [0,90,180,270]:
         with at(rot=a):
             box((0,14.203,.697),(28.48,.236,1.614),'Plaster',.014)
@@ -83,7 +109,7 @@ def facade():
         for s in [-1,1]:
             box((0,s*d/2,z),(w,.103,.194),'Carbon',.008)
             box((s*w/2,0,z),(.103,d,.194),'Carbon',.008)
-    box((.181,-6.2,2.814),(3.324,1.774,.169),'Carbon',.012)
+    box(PORCH_CENTER,PORCH_SIZE,'Carbon',.012)
     box((.181,-6.218,2.731),(3.253,1.687,.028),'Teak')
     for x in [-1.249,1.596]:
         box((x,-6.912,1.319),(.127,.126,2.842),'Carbon',.007)
